@@ -58,5 +58,8 @@
     "puzzle2048": "2048 पहेली",
     "memoryCard": "मेमोरी कार्ड",
     "mazeRunner": "भूलभुलैया"
+  },
+  "accessibility": {
+    "skipToMain": "मुख्य सामग्री पर जाएं"
   }
 }

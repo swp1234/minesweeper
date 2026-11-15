@@ -58,5 +58,8 @@
     "puzzle2048": "Puzzle 2048",
     "memoryCard": "Kartu Memori",
     "mazeRunner": "Labirin"
+  },
+  "accessibility": {
+    "skipToMain": "Lewati ke konten utama"
   }
 }

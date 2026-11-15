@@ -126,7 +126,7 @@ class I18n {
 }
 
 // Global i18n instance
-const i18n = new I18n();
+const i18n = window.i18n = new I18n();
 
 // Initialize i18n when DOM is ready
 document.addEventListener('DOMContentLoaded', async () => {

@@ -58,5 +58,8 @@
     "puzzle2048": "Puzzle 2048",
     "memoryCard": "Jogo da memória",
     "mazeRunner": "Labirinto"
+  },
+  "accessibility": {
+    "skipToMain": "Ir para o conteúdo principal"
   }
 }

@@ -58,5 +58,8 @@
     "puzzle2048": "2048 퍼즐",
     "memoryCard": "메모리 카드",
     "mazeRunner": "미로 탈출"
+  },
+  "accessibility": {
+    "skipToMain": "본문으로 건너뛰기"
   }
 }

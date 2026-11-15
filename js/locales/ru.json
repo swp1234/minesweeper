@@ -58,5 +58,8 @@
     "puzzle2048": "2048 Пазл",
     "memoryCard": "Карточки памяти",
     "mazeRunner": "Лабиринт"
+  },
+  "accessibility": {
+    "skipToMain": "Перейти к основному содержимому"
   }
 }

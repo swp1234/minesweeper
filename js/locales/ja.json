@@ -58,5 +58,8 @@
     "puzzle2048": "2048パズル",
     "memoryCard": "神経衰弱",
     "mazeRunner": "迷路ランナー"
+  },
+  "accessibility": {
+    "skipToMain": "メインコンテンツへ移動"
   }
 }
