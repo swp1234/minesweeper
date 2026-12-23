@@ -65,5 +65,11 @@
   "head": {
     "title": "Buscaminas | DopaBrain",
     "description": "Juego de puzzle clásico. Gratis en tu navegador y sin registro."
+  },
+  "help": {
+    "title": "Reglas del Buscaminas y primeras jugadas",
+    "p1": "Cada número indica cuántas de las ocho casillas vecinas esconden una mina. Ganas al abrir todas las seguras. El primer clic siempre es seguro. Marca una mina sospechosa con clic derecho o manteniendo pulsado en el móvil.",
+    "p2": "Principiante es un tablero de 9×9 con 10 minas, Intermedio de 16×16 con 40 y Experto tiene 480 casillas con 99. Si un número ya toca esa cantidad de banderas, sus otras vecinas son seguras.",
+    "p3": "Empieza por las esquinas y bordes de la zona abierta, donde hay menos vecinas. Un 1 que toca una sola casilla cerrada siempre señala una mina. Si nada es seguro, revisa otra parte del tablero antes de adivinar."
   }
 }

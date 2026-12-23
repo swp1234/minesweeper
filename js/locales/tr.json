@@ -65,5 +65,11 @@
   "head": {
     "title": "Mayın Tarlası | DopaBrain",
     "description": "Klasik bulmaca oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
+  },
+  "help": {
+    "title": "Mayın Tarlası kuralları ve ilk hamleler",
+    "p1": "Her sayı, çevresindeki sekiz karede kaç mayın olduğunu gösterir. Tüm güvenli kareleri açınca kazanırsınız. İlk tıklama her zaman güvenlidir. Şüpheli kareye sağ tıklayarak ya da telefonda uzun basarak bayrak koyun.",
+    "p2": "Başlangıç 9×9 tahta ve 10 mayın, Orta 16×16 ve 40, Uzman ise 480 kare ve 99 mayındır. Bir sayı zaten o kadar bayrağa değiyorsa diğer komşuları güvenle açılabilir.",
+    "p3": "Açılan alanın köşe ve kenarlarından başlayın; orada komşu sayısı azdır. Yalnızca bir kapalı kareye değen 1, o karenin mayın olduğunu gösterir. Emin değilseniz tahmin etmeden önce tahtanın başka bir yerine bakın."
   }
 }

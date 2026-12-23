@@ -65,5 +65,11 @@
   "head": {
     "title": "Minesweeper | DopaBrain",
     "description": "Game puzzle klasik. Gratis di browser, tanpa mendaftar."
+  },
+  "help": {
+    "title": "Aturan Minesweeper dan langkah pertama",
+    "p1": "Setiap angka menunjukkan berapa ranjau di delapan kotak sekitarnya. Anda menang setelah membuka semua kotak aman. Klik pertama selalu aman. Tandai kotak yang dicurigai dengan klik kanan, atau tekan lama di ponsel.",
+    "p2": "Pemula memakai papan 9×9 dengan 10 ranjau, Menengah 16×16 dengan 40, dan Ahli 480 kotak dengan 99. Jika sebuah angka sudah menyentuh bendera sebanyak itu, kotak tetangga lainnya aman dibuka.",
+    "p3": "Mulailah dari sudut dan tepi area yang terbuka karena tetangganya lebih sedikit. Angka 1 yang hanya menyentuh satu kotak tertutup pasti menandai ranjau. Jika belum pasti, periksa bagian lain sebelum menebak."
   }
 }

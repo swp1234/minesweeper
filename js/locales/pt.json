@@ -65,5 +65,11 @@
   "head": {
     "title": "Minesweeper | DopaBrain",
     "description": "Jogo de puzzle clássico. Grátis no navegador e sem cadastro."
+  },
+  "help": {
+    "title": "Regras do Campo Minado e primeiras jogadas",
+    "p1": "Cada número mostra quantas das oito casas vizinhas escondem uma mina. Você vence ao abrir todas as casas seguras. O primeiro clique é sempre seguro. Marque uma mina suspeita com o botão direito ou com um toque longo no celular.",
+    "p2": "Iniciante é um tabuleiro 9×9 com 10 minas, Intermediário é 16×16 com 40 e Especialista tem 480 casas com 99. Se um número já toca essa quantidade de bandeiras, as outras vizinhas são seguras.",
+    "p3": "Comece pelos cantos e bordas da área aberta, onde há menos vizinhas. Um 1 que toca só uma casa fechada sempre indica uma mina. Se nada for certo, olhe outra parte do tabuleiro antes de chutar."
   }
 }

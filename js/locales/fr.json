@@ -65,5 +65,11 @@
   "head": {
     "title": "Démineur | DopaBrain",
     "description": "Jeu de puzzle classique. Gratuit dans le navigateur, sans inscription."
+  },
+  "help": {
+    "title": "Règles du Démineur et premiers coups",
+    "p1": "Chaque chiffre indique combien des huit cases voisines cachent une mine. Vous gagnez en ouvrant toutes les cases sûres. Le premier clic est toujours sûr. Marquez une case suspecte d’un clic droit, ou d’un appui long sur téléphone.",
+    "p2": "Débutant : 9×9 cases et 10 mines. Intermédiaire : 16×16 et 40. Expert : 480 cases et 99. Si un chiffre touche déjà autant de drapeaux, ses autres voisines sont sûres.",
+    "p3": "Commencez par les coins et les bords de la zone ouverte, où il y a moins de voisines. Un 1 qui ne touche qu’une seule case fermée désigne toujours une mine. Si rien n’est certain, regardez ailleurs avant de deviner."
   }
 }

@@ -65,5 +65,11 @@
   "head": {
     "title": "Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain",
     "description": "Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!"
+  },
+  "help": {
+    "title": "Minesweeper rules and first moves",
+    "p1": "Each number tells you how many of the eight surrounding cells hide a mine. Open every safe cell to win. Your first click is always safe. Flag a suspected mine with a right-click, or with a long press on a phone.",
+    "p2": "Beginner is a 9 by 9 board with 10 mines, Intermediate is 16 by 16 with 40, and Expert has 480 cells with 99. If a number already touches that many flags, its other neighbours are safe to open.",
+    "p3": "Start at the corners and edges of an opened area, where numbers have fewer neighbours. A 1 that touches only one closed cell always marks a mine. When nothing is certain, look at another part of the board before you guess."
   }
 }

@@ -65,5 +65,11 @@
   "head": {
     "title": "Minensuchspiel | DopaBrain",
     "description": "Klassisches Puzzlespiel. Kostenlos im Browser, ohne Anmeldung."
+  },
+  "help": {
+    "title": "Minesweeper: Regeln und erste Züge",
+    "p1": "Jede Zahl zeigt, wie viele der acht Nachbarfelder eine Mine verbergen. Du gewinnst, wenn alle sicheren Felder offen sind. Der erste Klick ist immer sicher. Verdächtige Felder markierst du per Rechtsklick oder am Handy durch langes Drücken.",
+    "p2": "Anfänger spielt auf 9×9 Feldern mit 10 Minen, Mittel auf 16×16 mit 40 und Experte auf 480 Feldern mit 99. Berührt eine Zahl schon so viele Flaggen, sind ihre übrigen Nachbarn sicher.",
+    "p3": "Beginne an Ecken und Rändern des offenen Bereichs, dort gibt es weniger Nachbarn. Eine 1 mit nur einem geschlossenen Nachbarfeld zeigt immer eine Mine. Ist nichts sicher, prüfe erst einen anderen Bereich, bevor du rätst."
   }
 }
