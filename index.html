@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-dopabrain-theme="d" data-domain="brain" data-tone="game">
 <head>
     <meta charset="UTF-8">
     <script>
@@ -19,7 +19,7 @@
         }());
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0f0f23">
+    <meta name="theme-color" content="#E4EDF2">
     <meta name="description" content="Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!">
     <meta name="dateModified" content="2026-09-05">
 
@@ -119,6 +119,8 @@
         html[lang^="fr"] nav[aria-label="Related articles"] a[hreflang="fr"],
         html:not([lang^="ko"], [lang^="ja"], [lang^="fr"]) nav[aria-label="Related articles"] a[hreflang="en"] { display: flex !important; }
     </style>
+  <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
+  <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body data-minesweeper-contract="2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <a href="#main-content" class="skip-link" data-i18n="accessibility.skipToMain">Skip to main content</a>
@@ -151,7 +153,7 @@
 
     <div class="container" id="main-content">
         <header>
-            <h1 data-i18n="app.title">Minesweeper</h1>
+            <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/minesweeper.svg" alt="" width="240" height="180"></div><h1 data-i18n="app.title">Minesweeper</h1>
             <p class="subtitle" data-i18n="app.subtitle">Find the hidden mines!</p>
         </header>
 
@@ -268,7 +270,6 @@
         <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center" data-i18n="nav.relatedArticles">📖 Related Articles</p>
         <div style="display:flex;flex-direction:column;gap:6px">
             <a href="/portal/blog/ja/minesweeper-strategy-guide.html" data-target-slug="ja_minesweeper_guide" hreflang="ja" lang="ja" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">マインスイーパー攻略：数字から安全マスを読む</a>
-            <a href="/portal/blog/en/minesweeper-strategy-guide.html" data-target-slug="en_minesweeper_guide" hreflang="en" lang="en" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Minesweeper Strategy Guide</a>
             <a href="/portal/blog/ko/minesweeper-strategy-guide.html" data-target-slug="ko_minesweeper_guide" hreflang="ko" lang="ko" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">지뢰찾기 전략 가이드</a>
             <a href="/portal/blog/fr/minesweeper-strategy.html" data-target-slug="fr_minesweeper_guide" hreflang="fr" lang="fr" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Démineur : 2 règles pour une case sûre</a>
         </div>
@@ -277,10 +278,7 @@
     <div style="max-width:420px;margin:20px auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
       <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">More to Explore</h3>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-        <a href="/number-puzzle/" data-target-slug="number_puzzle" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">🔢</span><span data-i18n="related.numberPuzzle" style="font-size:12px;font-weight:600;color:#a0a0b8;">Number Puzzle</span></a>
         <a href="/puzzle-2048/" data-target-slug="puzzle_2048" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">🧩</span><span data-i18n="related.puzzle2048" style="font-size:12px;font-weight:600;color:#a0a0b8;">2048 Puzzle</span></a>
-        <a href="/memory-card/" data-target-slug="memory_card" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">🃏</span><span data-i18n="related.memoryCard" style="font-size:12px;font-weight:600;color:#a0a0b8;">Memory Card</span></a>
-        <a href="/maze-runner/" data-target-slug="maze_runner" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">🌀</span><span data-i18n="related.mazeRunner" style="font-size:12px;font-weight:600;color:#a0a0b8;">Maze Runner</span></a>
       </div>
     </div>
 </body>
