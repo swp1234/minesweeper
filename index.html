@@ -111,6 +111,14 @@
 
     <title data-i18n="app.title">Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain</title>
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* One strategy guide in the page language; English when there is no translation */
+        nav[aria-label="Related articles"] a[hreflang] { display: none !important; }
+        html[lang^="ko"] nav[aria-label="Related articles"] a[hreflang="ko"],
+        html[lang^="ja"] nav[aria-label="Related articles"] a[hreflang="ja"],
+        html[lang^="fr"] nav[aria-label="Related articles"] a[hreflang="fr"],
+        html:not([lang^="ko"], [lang^="ja"], [lang^="fr"]) nav[aria-label="Related articles"] a[hreflang="en"] { display: flex !important; }
+    </style>
 </head>
 <body data-minesweeper-contract="2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <a href="#main-content" class="skip-link" data-i18n="accessibility.skipToMain">Skip to main content</a>
@@ -259,10 +267,10 @@
     <nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">
         <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center" data-i18n="nav.relatedArticles">📖 Related Articles</p>
         <div style="display:flex;flex-direction:column;gap:6px">
-            <a href="/portal/blog/ja/minesweeper-strategy-guide.html" data-target-slug="ja_minesweeper_guide" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">マインスイーパー攻略：数字から安全マスを読む</a>
-            <a href="/portal/blog/en/minesweeper-strategy-guide.html" data-target-slug="en_minesweeper_guide" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Minesweeper Strategy Guide</a>
-            <a href="/portal/blog/ko/minesweeper-strategy-guide.html" data-target-slug="ko_minesweeper_guide" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">지뢰찾기 전략 가이드</a>
-            <a href="/portal/blog/fr/minesweeper-strategy.html" data-target-slug="fr_minesweeper_guide" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Démineur : 2 règles pour une case sûre</a>
+            <a href="/portal/blog/ja/minesweeper-strategy-guide.html" data-target-slug="ja_minesweeper_guide" hreflang="ja" lang="ja" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">マインスイーパー攻略：数字から安全マスを読む</a>
+            <a href="/portal/blog/en/minesweeper-strategy-guide.html" data-target-slug="en_minesweeper_guide" hreflang="en" lang="en" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Minesweeper Strategy Guide</a>
+            <a href="/portal/blog/ko/minesweeper-strategy-guide.html" data-target-slug="ko_minesweeper_guide" hreflang="ko" lang="ko" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">지뢰찾기 전략 가이드</a>
+            <a href="/portal/blog/fr/minesweeper-strategy.html" data-target-slug="fr_minesweeper_guide" hreflang="fr" lang="fr" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Démineur : 2 règles pour une case sûre</a>
         </div>
         <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;opacity:0.5;font-size:13px;text-decoration:none;color:inherit">← DopaBrain Home</a></p>
     </nav>
