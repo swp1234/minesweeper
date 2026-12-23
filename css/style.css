@@ -1041,3 +1041,5 @@ button:focus-visible {
 [data-domain="brain"] .new-game-btn { background: var(--t-accent) !important; color: var(--t-on-accent) !important; }
 [data-domain="brain"] .hint-btn { min-height: 44px; min-width: 44px; }
 [data-domain="brain"] .difficulty-menu { background: none; box-shadow: none; }
+
+[data-domain="brain"] .new-game-btn { min-height: 44px; }
