@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "Aller au contenu principal"
+  },
+  "head": {
+    "title": "Démineur | DopaBrain",
+    "description": "Jeu de puzzle classique. Gratuit dans le navigateur, sans inscription."
   }
 }

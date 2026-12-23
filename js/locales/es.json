@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "Ir al contenido principal"
+  },
+  "head": {
+    "title": "Buscaminas | DopaBrain",
+    "description": "Juego de puzzle clásico. Gratis en tu navegador y sin registro."
   }
 }

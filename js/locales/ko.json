@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "본문으로 건너뛰기"
+  },
+  "head": {
+    "title": "지뢰찾기 | DopaBrain",
+    "description": "숨은 지뢰를 피해 칸을 여는 퍼즐. 가입 없이 브라우저에서 무료로 이용할 수 있어요."
   }
 }

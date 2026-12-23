@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "Lewati ke konten utama"
+  },
+  "head": {
+    "title": "Minesweeper | DopaBrain",
+    "description": "Game puzzle klasik. Gratis di browser, tanpa mendaftar."
   }
 }

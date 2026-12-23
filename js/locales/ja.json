@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "メインコンテンツへ移動"
+  },
+  "head": {
+    "title": "マインスウィーパー | DopaBrain",
+    "description": "クラシックパズルゲーム。 登録不要、ブラウザで無料で使えます。"
   }
 }

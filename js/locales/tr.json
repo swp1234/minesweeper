@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "Ana içeriğe geç"
+  },
+  "head": {
+    "title": "Mayın Tarlası | DopaBrain",
+    "description": "Klasik bulmaca oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
   }
 }

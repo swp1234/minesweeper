@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "Skip to main content"
+  },
+  "head": {
+    "title": "Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain",
+    "description": "Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!"
   }
 }

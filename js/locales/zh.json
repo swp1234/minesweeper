@@ -61,5 +61,9 @@
   },
   "accessibility": {
     "skipToMain": "跳转到主要内容"
+  },
+  "head": {
+    "title": "扫雷游戏 | DopaBrain",
+    "description": "经典益智游戏。 无需注册，在浏览器中免费使用。"
   }
 }
