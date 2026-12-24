@@ -5,7 +5,7 @@
     <script>
         (function () {
             var allowedLanguages = new Set(['ko','en','ja','zh','es','pt','id','tr','de','fr','hi','ru']);
-            var allowedSources = new Set(['ja_minesweeper_guide','fr_minesweeper_guide']);
+            var allowedSources = new Set(['ja_minesweeper_guide','fr_minesweeper_guide','ko_minesweeper_guide','zh_minesweeper_guide']);
             var url = new URL(window.location.href);
             var lang = url.searchParams.get('lang');
             var source = url.searchParams.get('source');
@@ -20,8 +20,8 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#E4EDF2">
-    <meta name="description" data-i18n="head.description" content="Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!">
-    <meta name="dateModified" content="2026-09-05">
+    <meta name="description" content="Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!">
+    <meta name="dateModified" content="2026-12-25">
 
     <!-- SEO & Structured Data -->
     <meta name="keywords" content="minesweeper, puzzle game, classic game, brain game, logic game, mine sweeper">
@@ -52,7 +52,7 @@
         "@context": "https://schema.org/",
         "@type": "VideoGame",
         "name": "Minesweeper - Free Online Classic Puzzle Game",
-        "description": "Find hidden mines and uncover all safe cells. 3 difficulty levels with leaderboard and best time tracking.",
+        "description": "Find hidden mines and uncover all safe cells. Three levels, and every board can be solved without guessing.",
         "url": "https://dopabrain.com/minesweeper/",
         "image": "https://dopabrain.com/minesweeper/icon-512.svg",
         "author": { "@type": "Organization", "name": "DopaBrain", "url": "https://dopabrain.com" },
@@ -63,7 +63,7 @@
         "applicationCategory": "Game",
         "inLanguage": ["ko","en","zh","hi","ru","ja","es","pt","id","tr","de","fr"],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
-        "featureList": "3 difficulty levels, best time leaderboard, keyboard controls, flag counter, achievements, 12 languages"
+        "featureList": "3 difficulty levels, boards solvable without guessing, explained hints, best times, keyboard controls, 12 languages"
     }
     </script>
 
@@ -98,181 +98,94 @@
         gtag('config', 'G-J8GSWM40TV');
     </script>
 
-    <title data-i18n="head.title">Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain</title>
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        /* One strategy guide in the page language; English when there is no translation */
-        nav[aria-label="Related articles"] a[hreflang] { display: none !important; }
-        html[lang^="ko"] nav[aria-label="Related articles"] a[hreflang="ko"],
-        html[lang^="ja"] nav[aria-label="Related articles"] a[hreflang="ja"],
-        html[lang^="fr"] nav[aria-label="Related articles"] a[hreflang="fr"],
-        html:not([lang^="ko"], [lang^="ja"], [lang^="fr"]) nav[aria-label="Related articles"] a[hreflang="en"] { display: flex !important; }
-    </style>
+    <title>Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain</title>
+    <link rel="stylesheet" href="css/style.css?v=20261225">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-<style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
-<body data-minesweeper-contract="2026-09-05" data-ad-serving="suspended-invalid-traffic-2026-09-03">
-    <a href="#main-content" class="skip-link" data-i18n="accessibility.skipToMain">Skip to main content</a>
-    <div class="app-loader" id="app-loader"></div>
-
-    <!-- Sound Toggle -->
-    <button id="sound-toggle" class="sound-toggle" aria-label="Toggle sound" title="Toggle Sound">🔊</button>
-
-    <!-- Theme Toggle -->
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
-
-    <!-- Language Selector -->
-    <div class="language-selector">
-        <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language menu">🌐</button>
-        <div id="lang-menu" class="lang-menu hidden">
-            <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
-            <button class="lang-option" data-lang="en">🇺🇸 English</button>
-            <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
-            <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
-            <button class="lang-option" data-lang="es">🇪🇸 Español</button>
-            <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
-            <button class="lang-option" data-lang="id">🇮🇩 Bahasa Indonesia</button>
-            <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
-            <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
-            <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-            <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
-            <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
-        </div>
-    </div>
-
-    <div class="container" id="main-content">
-        <header>
-            <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/minesweeper.svg" alt="" width="240" height="180"></div><h1 data-i18n="app.title">Minesweeper - Classic Puzzle Game</h1>
-            <p class="subtitle" data-i18n="app.subtitle">Find the hidden mines!</p>
-        </header>
-
-        <!-- Difficulty Selection -->
-        <div id="difficulty-menu" class="difficulty-menu">
-            <h2 data-i18n="difficulty.title">Select Difficulty</h2>
-            <div class="difficulty-buttons">
-                <button class="difficulty-btn" data-difficulty="beginner">
-                    <div class="difficulty-name" data-i18n="difficulty.beginner">Beginner</div>
-                    <div class="difficulty-info">9x9 - 10 💣</div>
-                </button>
-                <button class="difficulty-btn" data-difficulty="intermediate">
-                    <div class="difficulty-name" data-i18n="difficulty.intermediate">Intermediate</div>
-                    <div class="difficulty-info">16x16 - 40 💣</div>
-                </button>
-                <button class="difficulty-btn" data-difficulty="expert">
-                    <div class="difficulty-name" data-i18n="difficulty.expert">Expert</div>
-                    <div class="difficulty-info">30x16 - 99 💣</div>
-                </button>
-            </div>
-        </div>
-
-        <!-- Game Interface -->
-        <div id="game-interface" class="game-interface hidden">
-            <div class="game-header">
-                <div class="stat">
-                    <span class="stat-label" data-i18n="game.time">Time</span>
-                    <span id="timer" class="stat-value">0</span>
-                </div>
-                <button id="hint-btn" class="hint-btn" aria-label="Get hint" title="Hint (H)">💡<span id="hint-count">3</span></button>
-                <button id="new-game-btn" class="new-game-btn" aria-label="Start new game" data-i18n="game.newGame">New Game</button>
-                <div class="stat">
-                    <span class="stat-label" data-i18n="game.flags">Flags</span>
-                    <span id="flag-counter" class="stat-value">0</span>
-                </div>
-            </div>
-
-            <div class="keyboard-hints" aria-label="Keyboard shortcuts">
-                <span class="kbd-hint"><kbd>Arrow</kbd> <span class="hint-desc" data-i18n="kbd.navigate">Navigate</span></span>
-                <span class="kbd-hint"><kbd>Space</kbd>/<kbd>Enter</kbd> <span class="hint-desc" data-i18n="kbd.reveal">Reveal</span></span>
-                <span class="kbd-hint"><kbd>F</kbd> <span class="hint-desc" data-i18n="kbd.flag">Flag</span></span>
-                <span class="kbd-hint"><kbd>R</kbd> <span class="hint-desc" data-i18n="kbd.restart">Restart</span></span>
-            </div>
-
-            <div class="game-board-wrapper">
-                <div id="game-board" class="game-board" role="grid" aria-keyshortcuts="ArrowUp ArrowDown ArrowLeft ArrowRight"></div>
-            </div>
-
-            <!-- Game Over Modal -->
-            <div id="game-over-modal" class="modal hidden">
-                <div class="modal-content">
-                    <h2 id="game-over-title" data-i18n="result.lost">Game Over</h2>
-                    <p id="game-over-message"></p>
-                    <div class="stats-display">
-                        <div class="stat-row">
-                            <span data-i18n="result.time">Time</span>
-                            <span id="final-time">0</span>s
-                        </div>
-                        <div class="stat-row">
-                            <span data-i18n="result.difficulty">Difficulty</span>
-                            <span id="final-difficulty">-</span>
-                        </div>
-                        <div class="stat-row">
-                            <span data-i18n="result.cells">Cells Cleared</span>
-                            <span id="final-cells">0</span>
-                        </div>
-                        <div class="stat-row">
-                            <span data-i18n="result.winRate">Win rate</span>
-                            <span id="win-rate">-</span>
-                        </div>
-                    </div>
-
-                    <!-- Leaderboard Section -->
-                    <div id="leaderboard-section" class="leaderboard-section">
-                        <h3 data-i18n="result.bestTime">Best Time</h3>
-                        <div class="leaderboard">
-                            <div class="leaderboard-item">
-                                <span class="difficulty-badge" data-i18n="difficulty.beginner">Beginner</span>
-                                <span id="best-beginner" class="best-time">--:--</span>
-                            </div>
-                            <div class="leaderboard-item">
-                                <span class="difficulty-badge" data-i18n="difficulty.intermediate">Intermediate</span>
-                                <span id="best-intermediate" class="best-time">--:--</span>
-                            </div>
-                            <div class="leaderboard-item">
-                                <span class="difficulty-badge" data-i18n="difficulty.expert">Expert</span>
-                                <span id="best-expert" class="best-time">--:--</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="modal-buttons">
-                        <button id="play-again-btn" class="btn-primary" data-i18n="result.playAgain">Play Again</button>
-                        <button id="share-score-btn" class="btn-secondary" data-i18n="game.shareScore">Share Score</button>
-                        <button id="back-menu-btn" class="btn-secondary" data-i18n="result.backMenu">Back to Menu</button>
-                    </div>
-                    <p id="share-status" role="status" aria-live="polite"></p>
-                </div>
-            </div>
-
-            <!-- Confetti Container -->
-            <div id="confetti-container" class="confetti-container"></div>
-        </div>
-    </div>
-
-    <script src="js/error-handler.js"></script>
-    <script src="js/i18n.js"></script>
-    <script src="/portal/js/haptic.js"></script>
-    <script src="/portal/js/daily-streak.js"></script>
-    <script src="/portal/js/achievements.js"></script>
-    <script src="js/app.js"></script>
-    <!-- Related Articles & Portal Link -->
-    <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">Minesweeper rules and first moves</h2><p data-i18n="help.p1">Each number tells you how many of the eight surrounding cells hide a mine. Open every safe cell to win. Your first click is always safe. Flag a suspected mine with a right-click, or with a long press on a phone.</p><p data-i18n="help.p2">Beginner is a 9 by 9 board with 10 mines, Intermediate is 16 by 16 with 40, and Expert has 480 cells with 99. If a number already touches that many flags, its other neighbours are safe to open.</p><p data-i18n="help.p3">Start at the corners and edges of an opened area, where numbers have fewer neighbours. A 1 that touches only one closed cell always marks a mine. When nothing is certain, look at another part of the board before you guess.</p></section>
-<nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">
-        <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center" data-i18n="nav.relatedArticles">📖 Related Articles</p>
-        <div style="display:flex;flex-direction:column;gap:6px">
-            <a href="/portal/blog/ja/minesweeper-strategy-guide.html" data-target-slug="ja_minesweeper_guide" hreflang="ja" lang="ja" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">マインスイーパー攻略：数字から安全マスを読む</a>
-            <a href="/portal/blog/ko/minesweeper-strategy-guide.html" data-target-slug="ko_minesweeper_guide" hreflang="ko" lang="ko" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">지뢰찾기 전략 가이드</a>
-            <a href="/portal/blog/fr/minesweeper-strategy.html" data-target-slug="fr_minesweeper_guide" hreflang="fr" lang="fr" style="display:flex;align-items:center;min-height:44px;padding:12px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">Démineur : 2 règles pour une case sûre</a>
-        </div>
-        <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;opacity:0.5;font-size:13px;text-decoration:none;color:inherit">← DopaBrain</a></p>
-    </nav>
-    <div style="max-width:420px;margin:20px auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
-      <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">More to Explore</h3>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-        <a href="/puzzle-2048/" data-target-slug="puzzle_2048" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">🧩</span><span data-i18n="related.puzzle2048" style="font-size:12px;font-weight:600;color:#a0a0b8;">2048 Puzzle</span></a>
+<body data-minesweeper-contract="2026-12-25" data-ad-serving="suspended-invalid-traffic-2026-09-03">
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to content</a>
+  <div id="app-loader" aria-hidden="true"></div>
+  <header class="ms-bar">
+    <a class="ms-brand" href="/portal/">DopaBrain</a>
+    <button id="themeToggle" class="ms-round" type="button" data-i18n-aria-label="ui.theme" aria-label="Switch light or dark">🌙</button>
+    <div class="ms-lang">
+      <button id="langBtn" class="ms-round" type="button" data-i18n-aria-label="ui.lang" aria-label="Change language" aria-expanded="false" aria-controls="langMenu">🌐</button>
+      <div id="langMenu" class="ms-menu" hidden>
+        <button type="button" data-lang="ko">한국어</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="hi">हिन्दी</button>
+        <button type="button" data-lang="ru">Русский</button>
+        <button type="button" data-lang="ja">日本語</button>
+        <button type="button" data-lang="es">Español</button>
+        <button type="button" data-lang="pt">Português</button>
+        <button type="button" data-lang="id">Indonesia</button>
+        <button type="button" data-lang="tr">Türkçe</button>
+        <button type="button" data-lang="de">Deutsch</button>
+        <button type="button" data-lang="fr">Français</button>
       </div>
     </div>
-<script src="/portal/js/app-head.js" defer></script>
+  </header>
+
+  <main id="main-content" class="ms-main" tabindex="-1">
+    <div class="ms-head">
+      <img src="/portal/img/domains/brain/minesweeper.svg" alt="" width="240" height="180">
+      <div><h1 data-i18n="app.title">Minesweeper</h1><p data-i18n="app.lead">Tap any cell to start. The first one is always safe, and every board can be solved without guessing.</p></div>
+    </div>
+    <div id="levels" class="ms-levels" role="group" data-i18n-aria-label="level.group" aria-label="Select Difficulty">
+      <button type="button" data-level="beginner" data-i18n="level.beginner">Beginner</button>
+      <button type="button" data-level="intermediate" data-i18n="level.intermediate">Intermediate</button>
+      <button type="button" data-level="expert" data-i18n="level.expert">Expert</button>
+    </div>
+    <div class="ms-tools">
+      <div id="tools" class="ms-row">
+        <div class="ms-counts">
+          <span role="img" data-i18n-aria-label="bar.time" aria-label="Time"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b id="timer">0:00</b>
+          <span role="img" data-i18n-aria-label="bar.mines" aria-label="Mines left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="12" r="7" fill="currentColor"/></svg></span><b id="mines">10</b>
+        </div>
+        <div class="ms-mode">
+          <button id="mode-open" type="button" aria-pressed="true" data-i18n="bar.open">Open</button>
+          <button id="mode-flag" type="button" aria-pressed="false" data-i18n="bar.flag">Flag</button>
+        </div>
+        <button id="hint-btn" type="button" data-i18n="bar.hint">Hint</button>
+      </div>
+      <section id="result" class="ms-result" aria-live="polite" hidden>
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+        <div class="ms-actions"><button id="mainBtn" class="ms-btn" type="button"></button><button id="newBtn" class="ms-btn soft" type="button" data-i18n="app.new">New Game</button></div>
+      </section>
+      <p id="say" role="status"></p>
+    </div>
+    <div id="game-board" class="ms-board" role="group" data-i18n-aria-label="app.title" aria-label="Minesweeper"></div>
+    <p class="ms-keys" data-i18n="app.keys">Keyboard: arrows to move, Enter to open, F to flag, H for a hint, R for a new game</p>
+    <p class="ms-keep" data-i18n="app.saved">Your board stays in this browser, so you can finish it later.</p>
+
+    <div id="after" hidden>
+      <div class="ms-share"><button id="shareBtn" class="ms-btn soft wide" type="button" data-i18n="share.button">Share this game</button><p id="share-status" role="status"></p></div>
+      <nav class="ms-next" aria-labelledby="next-title">
+        <h2 id="next-title" data-i18n="next.title">Try one of these next</h2>
+        <a class="ms-first" href="/puzzle-2048/" data-target-slug="puzzle_2048"><img src="/portal/img/domains/brain/puzzle-2048.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="next.p2048">2048 Puzzle</strong><span data-i18n="next.p2048Line">Number tile merging game</span></span></a>
+        <div class="ms-grid">
+          <a href="/color-blindness/" data-target-slug="color_blindness"><img src="/portal/img/domains/brain/color-blindness.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="next.color">Color Sensitivity Test</strong></a>
+          <a href="/iq-test/" data-target-slug="iq_test"><img src="/portal/img/domains/brain/iq-test.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="next.iq">Quick IQ Test</strong></a>
+          <a href="/lagling/" data-target-slug="lagling"><img src="/portal/img/domains/brain/lagling.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="next.lag">Lagling</strong></a>
+        </div>
+      </nav>
+    </div>
+
+    <section class="ms-about" aria-labelledby="help-title">
+      <h2 id="help-title" data-i18n="help.title">Minesweeper rules and first moves</h2>
+      <p data-i18n="help.p1">Each number tells you how many of the eight surrounding cells hide a mine. Open every safe cell to win. Your first click is always safe. Flag a suspected mine with a right-click, or with a long press on a phone.</p>
+      <p data-i18n="help.p2">Once a number touches that many flags, tap the number to open its other neighbours at once. Beginner has 10 mines, Intermediate 40 and Expert 99. On a phone the board grows taller so that cells stay easy to tap.</p>
+      <p data-i18n="help.p3">Start at the corners and edges of an opened area, where numbers have fewer neighbours. A 1 that touches only one closed cell always marks a mine. When nothing is certain, look at another part of the board before you guess.</p>
+      <p hidden><a id="guide" href="/portal/blog/ko/minesweeper-strategy-guide.html" data-target-slug="ko_minesweeper_guide" data-i18n="next.guide">Read the Minesweeper guide</a></p>
+    </section>
+  </main>
+  <footer class="ms-foot"><a href="/portal/" data-i18n="ui.home">DopaBrain Home</a></footer>
+  <script src="js/i18n.js?v=20261225"></script>
+  <script src="js/mines.js?v=20261225"></script>
+  <script src="js/app.js?v=20261225"></script>
 </body>
 </html>

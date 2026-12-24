@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Buscaminas - Juego de Puzzle Clásico",
-    "subtitle": "¡Encuentra las minas ocultas!"
-  },
-  "difficulty": {
-    "title": "Selecciona la Dificultad",
-    "beginner": "Principiante",
-    "intermediate": "Intermedio",
-    "expert": "Experto"
-  },
-  "game": {
-    "time": "Tiempo",
-    "flags": "Banderas",
-    "newGame": "Nuevo Juego",
-    "shareScore": "Compartir"
-  },
-  "result": {
-    "won": "¡Victoria!",
-    "wonMessage": "¡Felicidades! ¡Has revelado todas las celdas seguras!",
-    "lost": "Fin del Juego",
-    "lostMessage": "¡Pisaste una mina! ¡Intenta de nuevo!",
-    "time": "Tiempo",
-    "difficulty": "Dificultad",
-    "cells": "Celdas Reveladas",
-    "bestTime": "Mejor Tiempo",
-    "playAgain": "Jugar de Nuevo",
-    "backMenu": "Volver al Menú",
-    "winRate": "Victorias"
-  },
-  "kbd": {
-    "navigate": "Navegar",
-    "reveal": "Revelar",
-    "flag": "Bandera",
-    "restart": "Reiniciar"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "Copiar URL",
-    "success": "Compartido correctamente.",
-    "failed": "No se pudo compartir. Inténtalo de nuevo."
-  },
-  "nav": {
-    "relatedArticles": "📖 Artículos relacionados",
-    "backHome": "← Inicio DopaBrain"
-  },
-  "error": {
-    "storage": "Algunas funciones pueden estar limitadas en modo privado.",
-    "data": "Error al cargar datos. Actualice la página.",
-    "canvas": "Problema de renderizado. Inténtelo de nuevo.",
-    "audio": "Audio no disponible. Puede continuar.",
-    "network": "Verifique su conexión e inténtelo de nuevo.",
-    "general": "Algo salió mal. Actualice o inténtelo de nuevo."
-  },
-  "related": {
-    "title": "Más por explorar",
-    "numberPuzzle": "Puzzle numérico",
-    "puzzle2048": "Puzzle 2048",
-    "memoryCard": "Memoria",
-    "mazeRunner": "Laberinto"
-  },
-  "accessibility": {
-    "skipToMain": "Ir al contenido principal"
-  },
-  "head": {
-    "title": "Buscaminas | DopaBrain",
-    "description": "Juego de puzzle clásico. Gratis en tu navegador y sin registro."
-  },
-  "help": {
-    "title": "Reglas del Buscaminas y primeras jugadas",
-    "p1": "Cada número indica cuántas de las ocho casillas vecinas esconden una mina. Ganas al abrir todas las seguras. El primer clic siempre es seguro. Marca una mina sospechosa con clic derecho o manteniendo pulsado en el móvil.",
-    "p2": "Principiante es un tablero de 9×9 con 10 minas, Intermedio de 16×16 con 40 y Experto tiene 480 casillas con 99. Si un número ya toca esa cantidad de banderas, sus otras vecinas son seguras.",
-    "p3": "Empieza por las esquinas y bordes de la zona abierta, donde hay menos vecinas. Un 1 que toca una sola casilla cerrada siempre señala una mina. Si nada es seguro, revisa otra parte del tablero antes de adivinar."
-  }
+ "meta": {
+  "title": "Buscaminas | DopaBrain",
+  "description": "Buscaminas: Toca cualquier casilla para empezar. La primera siempre es segura y todos los tableros se resuelven sin adivinar."
+ },
+ "app": {
+  "title": "Buscaminas",
+  "lead": "Toca cualquier casilla para empezar. La primera siempre es segura y todos los tableros se resuelven sin adivinar.",
+  "new": "Nuevo Juego",
+  "saved": "Tu tablero queda guardado en este navegador para terminarlo después.",
+  "keys": "Teclado: flechas para moverte, Enter para abrir, F para la bandera, H para una pista, R para otra partida"
+ },
+ "level": {
+  "group": "Selecciona la Dificultad",
+  "beginner": "Principiante",
+  "intermediate": "Intermedio",
+  "expert": "Experto"
+ },
+ "bar": {
+  "open": "Abrir",
+  "flag": "Bandera",
+  "hint": "Pista",
+  "mines": "Minas restantes",
+  "time": "Tiempo"
+ },
+ "say": {
+  "safe": "Los números marcados demuestran que la casilla verde es segura.",
+  "mine": "Los números marcados demuestran que la casilla señalada es una mina.",
+  "first": "Primero abre cualquier casilla."
+ },
+ "won": {
+  "title": "¡Tablero completado!",
+  "record": "¡Nuevo mejor tiempo!",
+  "best": "Mejor tiempo {time}",
+  "helped": "Las partidas con pistas o segundos intentos no cuentan como mejor tiempo.",
+  "next": "Probar {level}"
+ },
+ "lost": {
+  "title": "Era una mina",
+  "known": "Los números marcados ya mostraban que ahí había una mina.",
+  "sure": "Esa casilla aún no se podía saber. La verde era segura con certeza.",
+  "keep": "Seguir jugando"
+ },
+ "share": {
+  "won": "Completé el Buscaminas nivel {level} en {time}. ¡Te toca!",
+  "text": "Un Buscaminas que se resuelve sin adivinar. ¡Pruébalo!",
+  "button": "Compartir este juego",
+  "copied": "¡Copiado!",
+  "error": "No se copió el enlace. Copia la dirección del navegador."
+ },
+ "cell": {
+  "at": "Fila {r}, columna {c}",
+  "closed": "cerrada",
+  "flag": "bandera",
+  "mine": "mina",
+  "empty": "vacía"
+ },
+ "next": {
+  "title": "Prueba esto después",
+  "p2048": "Puzzle 2048",
+  "p2048Line": "Juego de fusión de fichas numéricas",
+  "color": "Test de Sensibilidad al Color",
+  "iq": "Prueba de IQ Rápida",
+  "lag": "Lagling",
+  "guide": "Leer la guía del Buscaminas"
+ },
+ "help": {
+  "title": "Reglas del Buscaminas y primeras jugadas",
+  "p1": "Cada número indica cuántas de las ocho casillas vecinas esconden una mina. Ganas al abrir todas las seguras. El primer clic siempre es seguro. Marca una mina sospechosa con clic derecho o manteniendo pulsado en el móvil.",
+  "p2": "Cuando un número ya toca esa cantidad de banderas, tócalo para abrir de una vez el resto de sus vecinas. Principiante tiene 10 minas, Intermedio 40 y Experto 99. En el móvil el tablero se alarga para que las casillas sean fáciles de tocar.",
+  "p3": "Empieza por las esquinas y bordes de la zona abierta, donde hay menos vecinas. Un 1 que toca una sola casilla cerrada siempre señala una mina. Si nada es seguro, revisa otra parte del tablero antes de adivinar."
+ },
+ "ui": {
+  "skip": "Saltar al contenido",
+  "theme": "Cambiar entre claro y oscuro",
+  "lang": "Cambiar idioma",
+  "home": "DopaBrain Inicio"
+ }
 }

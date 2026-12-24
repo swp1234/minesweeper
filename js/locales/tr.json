@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Mayın Tarlası - Klasik Bulmaca Oyunu",
-    "subtitle": "Gizli mayınları bulun!"
-  },
-  "difficulty": {
-    "title": "Zorluk Seviyesini Seçin",
-    "beginner": "Başlangıç",
-    "intermediate": "Orta",
-    "expert": "Uzman"
-  },
-  "game": {
-    "time": "Zaman",
-    "flags": "Bayraklar",
-    "newGame": "Yeni Oyun",
-    "shareScore": "Puanı Paylaş"
-  },
-  "result": {
-    "won": "Zafer!",
-    "wonMessage": "Tebrikler! Tüm güvenli hücreleri açtınız!",
-    "lost": "Oyun Bitti",
-    "lostMessage": "Bir mayını attınız. Tekrar deneyin!",
-    "time": "Zaman",
-    "difficulty": "Zorluk",
-    "cells": "Açılan Hücreler",
-    "bestTime": "En İyi Zaman",
-    "playAgain": "Tekrar Oyna",
-    "backMenu": "Menüye Dön",
-    "winRate": "Kazanma oranı"
-  },
-  "kbd": {
-    "navigate": "Gezin",
-    "reveal": "Aç",
-    "flag": "Bayrak",
-    "restart": "Yeniden başlat"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "URL'yi kopyala",
-    "success": "Başarıyla paylaşıldı.",
-    "failed": "Paylaşım başarısız. Tekrar deneyin."
-  },
-  "nav": {
-    "relatedArticles": "📖 İlgili makaleler",
-    "backHome": "← DopaBrain Ana Sayfa"
-  },
-  "error": {
-    "storage": "Gizli modda bazı özellikler sınırlı olabilir.",
-    "data": "Veri yükleme hatası. Lütfen sayfayı yenileyin.",
-    "canvas": "Grafik oluşturma sorunu. Lütfen tekrar deneyin.",
-    "audio": "Ses kullanılamıyor. Devam edebilirsiniz.",
-    "network": "Bağlantınızı kontrol edip tekrar deneyin.",
-    "general": "Bir şeyler ters gitti. Yenileyip tekrar deneyin."
-  },
-  "related": {
-    "title": "Daha fazla keşfet",
-    "numberPuzzle": "Sayı Bulmacası",
-    "puzzle2048": "2048 Bulmaca",
-    "memoryCard": "Hafıza Kartı",
-    "mazeRunner": "Labirent"
-  },
-  "accessibility": {
-    "skipToMain": "Ana içeriğe geç"
-  },
-  "head": {
-    "title": "Mayın Tarlası | DopaBrain",
-    "description": "Klasik bulmaca oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
-  },
-  "help": {
-    "title": "Mayın Tarlası kuralları ve ilk hamleler",
-    "p1": "Her sayı, çevresindeki sekiz karede kaç mayın olduğunu gösterir. Tüm güvenli kareleri açınca kazanırsınız. İlk tıklama her zaman güvenlidir. Şüpheli kareye sağ tıklayarak ya da telefonda uzun basarak bayrak koyun.",
-    "p2": "Başlangıç 9×9 tahta ve 10 mayın, Orta 16×16 ve 40, Uzman ise 480 kare ve 99 mayındır. Bir sayı zaten o kadar bayrağa değiyorsa diğer komşuları güvenle açılabilir.",
-    "p3": "Açılan alanın köşe ve kenarlarından başlayın; orada komşu sayısı azdır. Yalnızca bir kapalı kareye değen 1, o karenin mayın olduğunu gösterir. Emin değilseniz tahmin etmeden önce tahtanın başka bir yerine bakın."
-  }
+ "meta": {
+  "title": "Mayın Tarlası | DopaBrain",
+  "description": "Mayın Tarlası: Başlamak için herhangi bir kareye dokunun. İlk kare her zaman güvenlidir ve her tahta tahmin etmeden çözülebilir."
+ },
+ "app": {
+  "title": "Mayın Tarlası",
+  "lead": "Başlamak için herhangi bir kareye dokunun. İlk kare her zaman güvenlidir ve her tahta tahmin etmeden çözülebilir.",
+  "new": "Yeni Oyun",
+  "saved": "Tahtanız bu tarayıcıda kalır, daha sonra bitirebilirsiniz.",
+  "keys": "Klavye: hareket için oklar, açmak için Enter, bayrak için F, ipucu için H, yeni oyun için R"
+ },
+ "level": {
+  "group": "Zorluk Seviyesini Seçin",
+  "beginner": "Başlangıç",
+  "intermediate": "Orta",
+  "expert": "Uzman"
+ },
+ "bar": {
+  "open": "Aç",
+  "flag": "Bayrak",
+  "hint": "İpucu",
+  "mines": "Kalan mayın",
+  "time": "Zaman"
+ },
+ "say": {
+  "safe": "Çerçeveli sayılar yeşil karenin güvenli olduğunu gösteriyor.",
+  "mine": "Çerçeveli sayılar işaretli karenin mayın olduğunu gösteriyor.",
+  "first": "Önce herhangi bir kareyi açın."
+ },
+ "won": {
+  "title": "Tahta tamamlandı!",
+  "record": "Yeni en iyi süre!",
+  "best": "En iyi süre {time}",
+  "helped": "İpucu kullanılan veya mayından sonra devam edilen oyunlar en iyi süreye sayılmaz.",
+  "next": "{level} seviyesini dene"
+ },
+ "lost": {
+  "title": "Orada mayın vardı",
+  "known": "Çerçeveli sayılar orada mayın olduğunu zaten gösteriyordu.",
+  "sure": "O kare henüz belli değildi. Yeşil kare kesinlikle güvenliydi.",
+  "keep": "Devam et"
+ },
+ "share": {
+  "won": "Mayın Tarlası {level} seviyesini {time} sürede bitirdim. Sıra sizde!",
+  "text": "Tahmin etmeden çözülen Mayın Tarlası. Siz de deneyin!",
+  "button": "Bu oyunu paylaş",
+  "copied": "Kopyalandı!",
+  "error": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın."
+ },
+ "cell": {
+  "at": "{r}. satır, {c}. sütun",
+  "closed": "kapalı",
+  "flag": "bayrak",
+  "mine": "mayın",
+  "empty": "boş"
+ },
+ "next": {
+  "title": "Sırada bunlar var",
+  "p2048": "2048 Bulmaca",
+  "p2048Line": "Sayı karosu birleştirme oyunu",
+  "color": "Renk Hassasiyeti Testi",
+  "iq": "Hızlı IQ Testi",
+  "lag": "Lagling",
+  "guide": "Mayın Tarlası rehberini oku"
+ },
+ "help": {
+  "title": "Mayın Tarlası kuralları ve ilk hamleler",
+  "p1": "Her sayı, çevresindeki sekiz karede kaç mayın olduğunu gösterir. Tüm güvenli kareleri açınca kazanırsınız. İlk tıklama her zaman güvenlidir. Şüpheli kareye sağ tıklayarak ya da telefonda uzun basarak bayrak koyun.",
+  "p2": "Bir sayının çevresinde o kadar bayrak olduğunda sayıya dokunun, diğer komşu kareler bir kerede açılır. Başlangıç seviyesinde 10, Orta seviyede 40, Uzman seviyesinde 99 mayın vardır. Telefonda karelere kolay dokunulsun diye tahta uzunlamasına büyür.",
+  "p3": "Açılan alanın köşe ve kenarlarından başlayın; orada komşu sayısı azdır. Yalnızca bir kapalı kareye değen 1, o karenin mayın olduğunu gösterir. Emin değilseniz tahmin etmeden önce tahtanın başka bir yerine bakın."
+ },
+ "ui": {
+  "skip": "İçeriğe geç",
+  "theme": "Açık veya koyu yap",
+  "lang": "Dili değiştir",
+  "home": "DopaBrain Ana Sayfa"
+ }
 }

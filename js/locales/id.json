@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Penyapu Ranjau - Permainan Puzzle Klasik",
-    "subtitle": "Temukan ranjau yang tersembunyi!"
-  },
-  "difficulty": {
-    "title": "Pilih Tingkat Kesulitan",
-    "beginner": "Pemula",
-    "intermediate": "Menengah",
-    "expert": "Ahli"
-  },
-  "game": {
-    "time": "Waktu",
-    "flags": "Bendera",
-    "newGame": "Permainan Baru",
-    "shareScore": "Bagikan Skor"
-  },
-  "result": {
-    "won": "Kemenangan!",
-    "wonMessage": "Selamat! Anda telah membuka semua sel yang aman!",
-    "lost": "Permainan Berakhir",
-    "lostMessage": "Anda mengenai ranjau. Coba lagi!",
-    "time": "Waktu",
-    "difficulty": "Tingkat Kesulitan",
-    "cells": "Sel Terbuka",
-    "bestTime": "Waktu Terbaik",
-    "playAgain": "Mainkan Lagi",
-    "backMenu": "Kembali ke Menu",
-    "winRate": "Rasio menang"
-  },
-  "kbd": {
-    "navigate": "Navigasi",
-    "reveal": "Buka",
-    "flag": "Bendera",
-    "restart": "Mulai ulang"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "Salin URL",
-    "success": "Berhasil dibagikan.",
-    "failed": "Gagal membagikan. Coba lagi."
-  },
-  "nav": {
-    "relatedArticles": "📖 Artikel terkait",
-    "backHome": "← Beranda DopaBrain"
-  },
-  "error": {
-    "storage": "Beberapa fitur mungkin terbatas dalam mode privat.",
-    "data": "Kesalahan memuat data. Silakan muat ulang.",
-    "canvas": "Masalah rendering grafis. Silakan coba lagi.",
-    "audio": "Audio tidak tersedia. Anda dapat melanjutkan.",
-    "network": "Periksa koneksi Anda dan coba lagi.",
-    "general": "Terjadi kesalahan. Muat ulang atau coba lagi."
-  },
-  "related": {
-    "title": "Jelajahi lebih lanjut",
-    "numberPuzzle": "Puzzle Angka",
-    "puzzle2048": "Puzzle 2048",
-    "memoryCard": "Kartu Memori",
-    "mazeRunner": "Labirin"
-  },
-  "accessibility": {
-    "skipToMain": "Lewati ke konten utama"
-  },
-  "head": {
-    "title": "Minesweeper | DopaBrain",
-    "description": "Game puzzle klasik. Gratis di browser, tanpa mendaftar."
-  },
-  "help": {
-    "title": "Aturan Minesweeper dan langkah pertama",
-    "p1": "Setiap angka menunjukkan berapa ranjau di delapan kotak sekitarnya. Anda menang setelah membuka semua kotak aman. Klik pertama selalu aman. Tandai kotak yang dicurigai dengan klik kanan, atau tekan lama di ponsel.",
-    "p2": "Pemula memakai papan 9×9 dengan 10 ranjau, Menengah 16×16 dengan 40, dan Ahli 480 kotak dengan 99. Jika sebuah angka sudah menyentuh bendera sebanyak itu, kotak tetangga lainnya aman dibuka.",
-    "p3": "Mulailah dari sudut dan tepi area yang terbuka karena tetangganya lebih sedikit. Angka 1 yang hanya menyentuh satu kotak tertutup pasti menandai ranjau. Jika belum pasti, periksa bagian lain sebelum menebak."
-  }
+ "meta": {
+  "title": "Minesweeper | DopaBrain",
+  "description": "Minesweeper: Ketuk kotak mana saja untuk mulai. Kotak pertama selalu aman, dan setiap papan bisa diselesaikan tanpa menebak."
+ },
+ "app": {
+  "title": "Minesweeper",
+  "lead": "Ketuk kotak mana saja untuk mulai. Kotak pertama selalu aman, dan setiap papan bisa diselesaikan tanpa menebak.",
+  "new": "Permainan Baru",
+  "saved": "Papanmu tersimpan di browser ini, jadi kamu bisa menyelesaikannya nanti.",
+  "keys": "Keyboard: panah untuk bergerak, Enter untuk membuka, F untuk bendera, H untuk petunjuk, R untuk permainan baru"
+ },
+ "level": {
+  "group": "Pilih Tingkat Kesulitan",
+  "beginner": "Pemula",
+  "intermediate": "Menengah",
+  "expert": "Ahli"
+ },
+ "bar": {
+  "open": "Buka",
+  "flag": "Bendera",
+  "hint": "Petunjuk",
+  "mines": "Sisa ranjau",
+  "time": "Waktu"
+ },
+ "say": {
+  "safe": "Angka bergaris tepi menunjukkan bahwa kotak hijau aman.",
+  "mine": "Angka bergaris tepi menunjukkan bahwa kotak yang ditandai adalah ranjau.",
+  "first": "Buka kotak mana saja dulu."
+ },
+ "won": {
+  "title": "Papan selesai!",
+  "record": "Waktu terbaik baru!",
+  "best": "Waktu terbaik {time}",
+  "helped": "Permainan dengan petunjuk atau lanjutan setelah ranjau tidak dihitung sebagai waktu terbaik.",
+  "next": "Coba {level}"
+ },
+ "lost": {
+  "title": "Itu ranjau",
+  "known": "Angka bergaris tepi sudah menunjukkan ada ranjau di sana.",
+  "sure": "Kotak itu belum bisa dipastikan. Kotak hijau pasti aman.",
+  "keep": "Lanjutkan"
+ },
+ "share": {
+  "won": "Aku menyelesaikan Minesweeper tingkat {level} dalam {time}. Giliranmu!",
+  "text": "Minesweeper yang bisa diselesaikan tanpa menebak. Coba, yuk!",
+  "button": "Bagikan game ini",
+  "copied": "Tersalin!",
+  "error": "Tautan tidak tersalin. Salin alamat dari peramban."
+ },
+ "cell": {
+  "at": "Baris {r}, kolom {c}",
+  "closed": "tertutup",
+  "flag": "bendera",
+  "mine": "ranjau",
+  "empty": "kosong"
+ },
+ "next": {
+  "title": "Coba ini berikutnya",
+  "p2048": "Puzzle 2048",
+  "p2048Line": "Game penggabungan ubin angka",
+  "color": "Tes Sensitivitas Warna",
+  "iq": "Tes IQ Cepat",
+  "lag": "Lagling",
+  "guide": "Baca panduan Minesweeper"
+ },
+ "help": {
+  "title": "Aturan Minesweeper dan langkah pertama",
+  "p1": "Setiap angka menunjukkan berapa ranjau di delapan kotak sekitarnya. Kamu menang setelah membuka semua kotak aman. Klik pertama selalu aman. Tandai kotak yang dicurigai dengan klik kanan, atau tekan lama di ponsel.",
+  "p2": "Jika sebuah angka sudah dikelilingi bendera sebanyak angkanya, ketuk angka itu untuk membuka kotak tetangga lainnya sekaligus. Pemula punya 10 ranjau, Menengah 40, dan Ahli 99. Di ponsel papan memanjang ke bawah supaya kotaknya mudah diketuk.",
+  "p3": "Mulailah dari sudut dan tepi area yang terbuka karena tetangganya lebih sedikit. Angka 1 yang hanya menyentuh satu kotak tertutup pasti menandai ranjau. Jika belum pasti, periksa bagian lain sebelum menebak."
+ },
+ "ui": {
+  "skip": "Langsung ke konten",
+  "theme": "Ganti terang atau gelap",
+  "lang": "Ganti bahasa",
+  "home": "DopaBrain Beranda"
+ }
 }

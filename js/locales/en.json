@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Minesweeper - Classic Puzzle Game",
-    "subtitle": "Find the hidden mines!"
-  },
-  "difficulty": {
-    "title": "Select Difficulty",
-    "beginner": "Beginner",
-    "intermediate": "Intermediate",
-    "expert": "Expert"
-  },
-  "game": {
-    "time": "Time",
-    "flags": "Flags",
-    "newGame": "New Game",
-    "shareScore": "Share Score"
-  },
-  "result": {
-    "won": "Victory!",
-    "wonMessage": "Congratulations! You've revealed all safe cells!",
-    "lost": "Game Over",
-    "lostMessage": "You hit a mine. Try again!",
-    "time": "Time",
-    "difficulty": "Difficulty",
-    "cells": "Cells Cleared",
-    "bestTime": "Best Time",
-    "playAgain": "Play Again",
-    "backMenu": "Back to Menu",
-    "winRate": "Win rate"
-  },
-  "kbd": {
-    "navigate": "Navigate",
-    "reveal": "Reveal",
-    "flag": "Flag",
-    "restart": "Restart"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "Copy URL",
-    "success": "Shared successfully.",
-    "failed": "Sharing failed. Please try again."
-  },
-  "nav": {
-    "relatedArticles": "📖 Related Articles",
-    "backHome": "← DopaBrain Home"
-  },
-  "error": {
-    "storage": "Some features may be limited in private mode. You can continue.",
-    "data": "Data loading error. Please refresh the page.",
-    "canvas": "Graphics rendering issue. Please try again.",
-    "audio": "Audio unavailable. You can still continue.",
-    "network": "Please check your connection and try again.",
-    "general": "Something went wrong. Please refresh or try again."
-  },
-  "related": {
-    "title": "More to Explore",
-    "numberPuzzle": "Number Puzzle",
-    "puzzle2048": "2048 Puzzle",
-    "memoryCard": "Memory Card",
-    "mazeRunner": "Maze Runner"
-  },
-  "accessibility": {
-    "skipToMain": "Skip to main content"
-  },
-  "head": {
-    "title": "Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain",
-    "description": "Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!"
-  },
-  "help": {
-    "title": "Minesweeper rules and first moves",
-    "p1": "Each number tells you how many of the eight surrounding cells hide a mine. Open every safe cell to win. Your first click is always safe. Flag a suspected mine with a right-click, or with a long press on a phone.",
-    "p2": "Beginner is a 9 by 9 board with 10 mines, Intermediate is 16 by 16 with 40, and Expert has 480 cells with 99. If a number already touches that many flags, its other neighbours are safe to open.",
-    "p3": "Start at the corners and edges of an opened area, where numbers have fewer neighbours. A 1 that touches only one closed cell always marks a mine. When nothing is certain, look at another part of the board before you guess."
-  }
+ "meta": {
+  "title": "Play Minesweeper Online Free - Classic Puzzle Game | DopaBrain",
+  "description": "Play Minesweeper free online — no download needed. Uncover safe cells, flag hidden mines, and test your logic across 3 difficulty levels. Play now!"
+ },
+ "app": {
+  "title": "Minesweeper",
+  "lead": "Tap any cell to start. The first one is always safe, and every board can be solved without guessing.",
+  "new": "New Game",
+  "saved": "Your board stays in this browser, so you can finish it later.",
+  "keys": "Keyboard: arrows to move, Enter to open, F to flag, H for a hint, R for a new game"
+ },
+ "level": {
+  "group": "Select Difficulty",
+  "beginner": "Beginner",
+  "intermediate": "Intermediate",
+  "expert": "Expert"
+ },
+ "bar": {
+  "open": "Open",
+  "flag": "Flag",
+  "hint": "Hint",
+  "mines": "Mines left",
+  "time": "Time"
+ },
+ "say": {
+  "safe": "The outlined numbers show that the green cell is safe.",
+  "mine": "The outlined numbers show that the marked cell is a mine.",
+  "first": "Open any cell first."
+ },
+ "won": {
+  "title": "Board cleared!",
+  "record": "New best time!",
+  "best": "Best time {time}",
+  "helped": "Games with hints or second tries do not count as a best time.",
+  "next": "Try {level}"
+ },
+ "lost": {
+  "title": "That was a mine",
+  "known": "The outlined numbers already showed a mine there.",
+  "sure": "Nothing had settled that cell yet. The green one was sure to be safe.",
+  "keep": "Keep going"
+ },
+ "share": {
+  "won": "I cleared {level} Minesweeper in {time}. Your turn!",
+  "text": "Minesweeper boards you can solve without guessing. Give it a try!",
+  "button": "Share this game",
+  "copied": "Copied!",
+  "error": "The link was not copied. Copy the address from your browser."
+ },
+ "cell": {
+  "at": "Row {r}, column {c}",
+  "closed": "closed",
+  "flag": "flag",
+  "mine": "mine",
+  "empty": "empty"
+ },
+ "next": {
+  "title": "Try one of these next",
+  "p2048": "2048 Puzzle",
+  "p2048Line": "Number tile merging game",
+  "color": "Color Sensitivity Test",
+  "iq": "Quick IQ Test",
+  "lag": "Lagling",
+  "guide": "Read the Minesweeper guide"
+ },
+ "help": {
+  "title": "Minesweeper rules and first moves",
+  "p1": "Each number tells you how many of the eight surrounding cells hide a mine. Open every safe cell to win. Your first click is always safe. Flag a suspected mine with a right-click, or with a long press on a phone.",
+  "p2": "Once a number touches that many flags, tap the number to open its other neighbours at once. Beginner has 10 mines, Intermediate 40 and Expert 99. On a phone the board grows taller so that cells stay easy to tap.",
+  "p3": "Start at the corners and edges of an opened area, where numbers have fewer neighbours. A 1 that touches only one closed cell always marks a mine. When nothing is certain, look at another part of the board before you guess."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "theme": "Switch light or dark",
+  "lang": "Change language",
+  "home": "DopaBrain Home"
+ }
 }

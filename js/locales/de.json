@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Minesweeper - Klassisches Puzzlespiel",
-    "subtitle": "Finden Sie die versteckten Minen!"
-  },
-  "difficulty": {
-    "title": "Schwierigkeitsgrad wählen",
-    "beginner": "Anfänger",
-    "intermediate": "Mittelstufe",
-    "expert": "Experte"
-  },
-  "game": {
-    "time": "Zeit",
-    "flags": "Flaggen",
-    "newGame": "Neues Spiel",
-    "shareScore": "Teilen"
-  },
-  "result": {
-    "won": "Sieg!",
-    "wonMessage": "Glückwunsch! Sie haben alle sicheren Zellen aufgedeckt!",
-    "lost": "Spielende",
-    "lostMessage": "Sie haben eine Mine betreten. Versuchen Sie es erneut!",
-    "time": "Zeit",
-    "difficulty": "Schwierigkeit",
-    "cells": "Aufgedeckte Zellen",
-    "bestTime": "Beste Zeit",
-    "playAgain": "Nochmal spielen",
-    "backMenu": "Zurück zum Menü",
-    "winRate": "Siegquote"
-  },
-  "kbd": {
-    "navigate": "Navigieren",
-    "reveal": "Aufdecken",
-    "flag": "Flagge",
-    "restart": "Neustart"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "URL kopieren",
-    "success": "Erfolgreich geteilt.",
-    "failed": "Teilen fehlgeschlagen. Bitte erneut versuchen."
-  },
-  "nav": {
-    "relatedArticles": "📖 Verwandte Artikel",
-    "backHome": "← DopaBrain Startseite"
-  },
-  "error": {
-    "storage": "Einige Funktionen sind im privaten Modus eingeschränkt.",
-    "data": "Fehler beim Laden. Bitte Seite aktualisieren.",
-    "canvas": "Grafikfehler. Bitte erneut versuchen.",
-    "audio": "Audio nicht verfügbar. Sie können fortfahren.",
-    "network": "Bitte Verbindung prüfen und erneut versuchen.",
-    "general": "Etwas ist schiefgelaufen. Bitte aktualisieren oder erneut versuchen."
-  },
-  "related": {
-    "title": "Mehr entdecken",
-    "numberPuzzle": "Zahlen-Puzzle",
-    "puzzle2048": "2048 Puzzle",
-    "memoryCard": "Memory-Spiel",
-    "mazeRunner": "Labyrinth"
-  },
-  "accessibility": {
-    "skipToMain": "Zum Hauptinhalt springen"
-  },
-  "head": {
-    "title": "Minensuchspiel | DopaBrain",
-    "description": "Klassisches Puzzlespiel. Kostenlos im Browser, ohne Anmeldung."
-  },
-  "help": {
-    "title": "Minesweeper: Regeln und erste Züge",
-    "p1": "Jede Zahl zeigt, wie viele der acht Nachbarfelder eine Mine verbergen. Du gewinnst, wenn alle sicheren Felder offen sind. Der erste Klick ist immer sicher. Verdächtige Felder markierst du per Rechtsklick oder am Handy durch langes Drücken.",
-    "p2": "Anfänger spielt auf 9×9 Feldern mit 10 Minen, Mittel auf 16×16 mit 40 und Experte auf 480 Feldern mit 99. Berührt eine Zahl schon so viele Flaggen, sind ihre übrigen Nachbarn sicher.",
-    "p3": "Beginne an Ecken und Rändern des offenen Bereichs, dort gibt es weniger Nachbarn. Eine 1 mit nur einem geschlossenen Nachbarfeld zeigt immer eine Mine. Ist nichts sicher, prüfe erst einen anderen Bereich, bevor du rätst."
-  }
+ "meta": {
+  "title": "Minensuchspiel | DopaBrain",
+  "description": "Minesweeper: Tippe auf ein beliebiges Feld. Das erste ist immer sicher, und jedes Spielfeld lässt sich ohne Raten lösen."
+ },
+ "app": {
+  "title": "Minesweeper",
+  "lead": "Tippe auf ein beliebiges Feld. Das erste ist immer sicher, und jedes Spielfeld lässt sich ohne Raten lösen.",
+  "new": "Neues Spiel",
+  "saved": "Dein Spielfeld bleibt in diesem Browser, du kannst es später beenden.",
+  "keys": "Tastatur: Pfeile zum Bewegen, Enter zum Öffnen, F für Flagge, H für Tipp, R für neues Spiel"
+ },
+ "level": {
+  "group": "Schwierigkeitsgrad wählen",
+  "beginner": "Anfänger",
+  "intermediate": "Mittelstufe",
+  "expert": "Experte"
+ },
+ "bar": {
+  "open": "Öffnen",
+  "flag": "Flagge",
+  "hint": "Tipp",
+  "mines": "Übrige Minen",
+  "time": "Zeit"
+ },
+ "say": {
+  "safe": "Die umrandeten Zahlen zeigen: Das grüne Feld ist sicher.",
+  "mine": "Die umrandeten Zahlen zeigen: Im markierten Feld liegt eine Mine.",
+  "first": "Öffne zuerst ein beliebiges Feld."
+ },
+ "won": {
+  "title": "Geschafft!",
+  "record": "Neue Bestzeit!",
+  "best": "Bestzeit {time}",
+  "helped": "Spiele mit Tipps oder zweitem Versuch zählen nicht als Bestzeit.",
+  "next": "{level} probieren"
+ },
+ "lost": {
+  "title": "Das war eine Mine",
+  "known": "Die umrandeten Zahlen haben dort schon eine Mine verraten.",
+  "sure": "Über dieses Feld war noch nichts bekannt. Das grüne war sicher.",
+  "keep": "Weiterspielen"
+ },
+ "share": {
+  "won": "Ich habe Minesweeper ({level}) in {time} gelöst. Du bist dran!",
+  "text": "Minesweeper, das sich ohne Raten lösen lässt. Probier es aus!",
+  "button": "Spiel teilen",
+  "copied": "Kopiert!",
+  "error": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser."
+ },
+ "cell": {
+  "at": "Zeile {r}, Spalte {c}",
+  "closed": "geschlossen",
+  "flag": "Flagge",
+  "mine": "Mine",
+  "empty": "leer"
+ },
+ "next": {
+  "title": "Probier als Nächstes",
+  "p2048": "2048 Puzzle",
+  "p2048Line": "Zahlenplättchen-Fusionsspiel",
+  "color": "Farbempfindlichkeitstest",
+  "iq": "Schneller IQ-Test",
+  "lag": "Lagling",
+  "guide": "Minesweeper-Anleitung lesen"
+ },
+ "help": {
+  "title": "Minesweeper: Regeln und erste Züge",
+  "p1": "Jede Zahl zeigt, wie viele der acht Nachbarfelder eine Mine verbergen. Du gewinnst, wenn alle sicheren Felder offen sind. Der erste Klick ist immer sicher. Verdächtige Felder markierst du per Rechtsklick oder am Handy durch langes Drücken.",
+  "p2": "Hat eine Zahl genauso viele Flaggen um sich, tippe auf die Zahl, und die übrigen Nachbarn öffnen sich auf einmal. Anfänger hat 10 Minen, Mittelstufe 40 und Experte 99. Auf dem Handy wird das Spielfeld höher, damit du die Felder gut triffst.",
+  "p3": "Beginne an Ecken und Rändern des offenen Bereichs, dort gibt es weniger Nachbarn. Eine 1 mit nur einem geschlossenen Nachbarfeld zeigt immer eine Mine. Ist nichts sicher, prüfe erst einen anderen Bereich, bevor du rätst."
+ },
+ "ui": {
+  "skip": "Zum Inhalt springen",
+  "theme": "Hell oder dunkel",
+  "lang": "Sprache ändern",
+  "home": "DopaBrain Startseite"
+ }
 }

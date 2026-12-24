@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Démineur - Jeu de Puzzle Classique",
-    "subtitle": "Trouvez les mines cachées!"
-  },
-  "difficulty": {
-    "title": "Sélectionnez la Difficulté",
-    "beginner": "Débutant",
-    "intermediate": "Intermédiaire",
-    "expert": "Expert"
-  },
-  "game": {
-    "time": "Temps",
-    "flags": "Drapeaux",
-    "newGame": "Nouveau Jeu",
-    "shareScore": "Partager"
-  },
-  "result": {
-    "won": "Victoire!",
-    "wonMessage": "Félicitations! Vous avez découvert toutes les cellules sûres!",
-    "lost": "Fin de Jeu",
-    "lostMessage": "Vous avez marché sur une mine. Réessayez!",
-    "time": "Temps",
-    "difficulty": "Difficulté",
-    "cells": "Cellules Découvertes",
-    "bestTime": "Meilleur Temps",
-    "playAgain": "Rejouer",
-    "backMenu": "Retour au Menu",
-    "winRate": "Taux de victoire"
-  },
-  "kbd": {
-    "navigate": "Naviguer",
-    "reveal": "Révéler",
-    "flag": "Drapeau",
-    "restart": "Redémarrer"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "Copier l'URL",
-    "success": "Partage réussi.",
-    "failed": "Échec du partage. Veuillez réessayer."
-  },
-  "nav": {
-    "relatedArticles": "📖 Articles connexes",
-    "backHome": "← Accueil DopaBrain"
-  },
-  "error": {
-    "storage": "Certaines fonctions peuvent être limitées en mode privé.",
-    "data": "Erreur de chargement. Veuillez rafraîchir la page.",
-    "canvas": "Problème de rendu graphique. Veuillez réessayer.",
-    "audio": "Audio indisponible. Vous pouvez continuer.",
-    "network": "Vérifiez votre connexion et réessayez.",
-    "general": "Un problème est survenu. Rafraîchissez ou réessayez."
-  },
-  "related": {
-    "title": "Plus à explorer",
-    "numberPuzzle": "Puzzle numérique",
-    "puzzle2048": "Puzzle 2048",
-    "memoryCard": "Jeu de mémoire",
-    "mazeRunner": "Labyrinthe"
-  },
-  "accessibility": {
-    "skipToMain": "Aller au contenu principal"
-  },
-  "head": {
-    "title": "Démineur | DopaBrain",
-    "description": "Jeu de puzzle classique. Gratuit dans le navigateur, sans inscription."
-  },
-  "help": {
-    "title": "Règles du Démineur et premiers coups",
-    "p1": "Chaque chiffre indique combien des huit cases voisines cachent une mine. Vous gagnez en ouvrant toutes les cases sûres. Le premier clic est toujours sûr. Marquez une case suspecte d’un clic droit, ou d’un appui long sur téléphone.",
-    "p2": "Débutant : 9×9 cases et 10 mines. Intermédiaire : 16×16 et 40. Expert : 480 cases et 99. Si un chiffre touche déjà autant de drapeaux, ses autres voisines sont sûres.",
-    "p3": "Commencez par les coins et les bords de la zone ouverte, où il y a moins de voisines. Un 1 qui ne touche qu’une seule case fermée désigne toujours une mine. Si rien n’est certain, regardez ailleurs avant de deviner."
-  }
+ "meta": {
+  "title": "Démineur | DopaBrain",
+  "description": "Démineur : Touchez une case pour commencer. La première est toujours sûre et chaque grille se résout sans deviner."
+ },
+ "app": {
+  "title": "Démineur",
+  "lead": "Touchez une case pour commencer. La première est toujours sûre et chaque grille se résout sans deviner.",
+  "new": "Nouveau Jeu",
+  "saved": "Votre grille reste dans ce navigateur, vous pourrez la finir plus tard.",
+  "keys": "Clavier : flèches pour se déplacer, Entrée pour ouvrir, F pour le drapeau, H pour un indice, R pour une nouvelle partie"
+ },
+ "level": {
+  "group": "Sélectionnez la Difficulté",
+  "beginner": "Débutant",
+  "intermediate": "Intermédiaire",
+  "expert": "Expert"
+ },
+ "bar": {
+  "open": "Ouvrir",
+  "flag": "Drapeau",
+  "hint": "Indice",
+  "mines": "Mines restantes",
+  "time": "Temps"
+ },
+ "say": {
+  "safe": "Les chiffres entourés prouvent que la case verte est sûre.",
+  "mine": "Les chiffres entourés prouvent que la case signalée est une mine.",
+  "first": "Ouvrez d’abord une case."
+ },
+ "won": {
+  "title": "Grille terminée !",
+  "record": "Nouveau record !",
+  "best": "Meilleur temps {time}",
+  "helped": "Les parties avec indices ou seconde chance ne comptent pas comme meilleur temps.",
+  "next": "Essayer {level}"
+ },
+ "lost": {
+  "title": "C’était une mine",
+  "known": "Les chiffres entourés montraient déjà une mine à cet endroit.",
+  "sure": "Rien ne permettait encore de juger cette case. La verte était sûre.",
+  "keep": "Continuer"
+ },
+ "share": {
+  "won": "J’ai terminé le Démineur ({level}) en {time}. À vous !",
+  "text": "Un Démineur qui se résout sans deviner. Essayez-le !",
+  "button": "Partager ce jeu",
+  "copied": "Copié !",
+  "error": "Le lien n’a pas été copié. Copiez l’adresse du navigateur."
+ },
+ "cell": {
+  "at": "Ligne {r}, colonne {c}",
+  "closed": "fermée",
+  "flag": "drapeau",
+  "mine": "mine",
+  "empty": "vide"
+ },
+ "next": {
+  "title": "À essayer ensuite",
+  "p2048": "Puzzle 2048",
+  "p2048Line": "Jeu de fusion de tuiles numériques",
+  "color": "Test de Sensibilité aux Couleurs",
+  "iq": "Test de QI Rapide",
+  "lag": "Lagling",
+  "guide": "Lire le guide du Démineur"
+ },
+ "help": {
+  "title": "Règles du Démineur et premiers coups",
+  "p1": "Chaque chiffre indique combien des huit cases voisines cachent une mine. Vous gagnez en ouvrant toutes les cases sûres. Le premier clic est toujours sûr. Marquez une case suspecte d’un clic droit, ou d’un appui long sur téléphone.",
+  "p2": "Quand un chiffre touche déjà autant de drapeaux, touchez-le pour ouvrir d’un coup ses autres voisines. Débutant compte 10 mines, Intermédiaire 40 et Expert 99. Sur téléphone, la grille s’allonge pour que les cases restent faciles à toucher.",
+  "p3": "Commencez par les coins et les bords de la zone ouverte, où il y a moins de voisines. Un 1 qui ne touche qu’une seule case fermée désigne toujours une mine. Si rien n’est certain, regardez ailleurs avant de deviner."
+ },
+ "ui": {
+  "skip": "Aller au contenu",
+  "theme": "Clair ou sombre",
+  "lang": "Changer de langue",
+  "home": "DopaBrain Accueil"
+ }
 }

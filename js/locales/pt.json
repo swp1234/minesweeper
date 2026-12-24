@@ -1,75 +1,79 @@
 {
-  "app": {
-    "title": "Campo Minado - Jogo de Puzzle Clássico",
-    "subtitle": "Encontre as minas ocultas!"
-  },
-  "difficulty": {
-    "title": "Selecione a Dificuldade",
-    "beginner": "Iniciante",
-    "intermediate": "Intermediário",
-    "expert": "Especialista"
-  },
-  "game": {
-    "time": "Tempo",
-    "flags": "Bandeiras",
-    "newGame": "Novo Jogo",
-    "shareScore": "Compartilhar"
-  },
-  "result": {
-    "won": "Vitória!",
-    "wonMessage": "Parabéns! Você revelou todas as células seguras!",
-    "lost": "Fim do Jogo",
-    "lostMessage": "Você pisou em uma mina. Tente novamente!",
-    "time": "Tempo",
-    "difficulty": "Dificuldade",
-    "cells": "Células Reveladas",
-    "bestTime": "Melhor Tempo",
-    "playAgain": "Jogar Novamente",
-    "backMenu": "Voltar ao Menu",
-    "winRate": "Vitórias"
-  },
-  "kbd": {
-    "navigate": "Navegar",
-    "reveal": "Revelar",
-    "flag": "Bandeira",
-    "restart": "Reiniciar"
-  },
-  "share": {
-    "twitter": "Twitter",
-    "copyUrl": "Copiar URL",
-    "success": "Compartilhado com sucesso.",
-    "failed": "Falha ao compartilhar. Tente novamente."
-  },
-  "nav": {
-    "relatedArticles": "📖 Artigos relacionados",
-    "backHome": "← Início DopaBrain"
-  },
-  "error": {
-    "storage": "Algumas funções podem ser limitadas no modo privado.",
-    "data": "Erro ao carregar dados. Atualize a página.",
-    "canvas": "Problema de renderização. Tente novamente.",
-    "audio": "Áudio indisponível. Você pode continuar.",
-    "network": "Verifique sua conexão e tente novamente.",
-    "general": "Algo deu errado. Atualize ou tente novamente."
-  },
-  "related": {
-    "title": "Mais para explorar",
-    "numberPuzzle": "Puzzle numérico",
-    "puzzle2048": "Puzzle 2048",
-    "memoryCard": "Jogo da memória",
-    "mazeRunner": "Labirinto"
-  },
-  "accessibility": {
-    "skipToMain": "Ir para o conteúdo principal"
-  },
-  "head": {
-    "title": "Minesweeper | DopaBrain",
-    "description": "Jogo de puzzle clássico. Grátis no navegador e sem cadastro."
-  },
-  "help": {
-    "title": "Regras do Campo Minado e primeiras jogadas",
-    "p1": "Cada número mostra quantas das oito casas vizinhas escondem uma mina. Você vence ao abrir todas as casas seguras. O primeiro clique é sempre seguro. Marque uma mina suspeita com o botão direito ou com um toque longo no celular.",
-    "p2": "Iniciante é um tabuleiro 9×9 com 10 minas, Intermediário é 16×16 com 40 e Especialista tem 480 casas com 99. Se um número já toca essa quantidade de bandeiras, as outras vizinhas são seguras.",
-    "p3": "Comece pelos cantos e bordas da área aberta, onde há menos vizinhas. Um 1 que toca só uma casa fechada sempre indica uma mina. Se nada for certo, olhe outra parte do tabuleiro antes de chutar."
-  }
+ "meta": {
+  "title": "Minesweeper | DopaBrain",
+  "description": "Campo Minado: Toque em qualquer casa para começar. A primeira é sempre segura, e todo tabuleiro pode ser resolvido sem chutar."
+ },
+ "app": {
+  "title": "Campo Minado",
+  "lead": "Toque em qualquer casa para começar. A primeira é sempre segura, e todo tabuleiro pode ser resolvido sem chutar.",
+  "new": "Novo Jogo",
+  "saved": "Seu tabuleiro fica guardado neste navegador para você terminar depois.",
+  "keys": "Teclado: setas para mover, Enter para abrir, F para bandeira, H para dica, R para novo jogo"
+ },
+ "level": {
+  "group": "Selecione a Dificuldade",
+  "beginner": "Iniciante",
+  "intermediate": "Intermediário",
+  "expert": "Especialista"
+ },
+ "bar": {
+  "open": "Abrir",
+  "flag": "Bandeira",
+  "hint": "Dica",
+  "mines": "Minas restantes",
+  "time": "Tempo"
+ },
+ "say": {
+  "safe": "Os números contornados mostram que a casa verde é segura.",
+  "mine": "Os números contornados mostram que a casa marcada é uma mina.",
+  "first": "Primeiro abra qualquer casa."
+ },
+ "won": {
+  "title": "Tabuleiro concluído!",
+  "record": "Novo melhor tempo!",
+  "best": "Melhor tempo {time}",
+  "helped": "Partidas com dicas ou segundas chances não contam como melhor tempo.",
+  "next": "Tentar {level}"
+ },
+ "lost": {
+  "title": "Era uma mina",
+  "known": "Os números contornados já mostravam uma mina ali.",
+  "sure": "Ainda não dava para saber essa casa. A verde era segura com certeza.",
+  "keep": "Continuar"
+ },
+ "share": {
+  "won": "Terminei o Campo Minado nível {level} em {time}. Sua vez!",
+  "text": "Um Campo Minado que se resolve sem chutar. Experimente!",
+  "button": "Compartilhar este jogo",
+  "copied": "Copiado!",
+  "error": "O link não foi copiado. Copie o endereço do navegador."
+ },
+ "cell": {
+  "at": "Linha {r}, coluna {c}",
+  "closed": "fechada",
+  "flag": "bandeira",
+  "mine": "mina",
+  "empty": "vazia"
+ },
+ "next": {
+  "title": "Experimente a seguir",
+  "p2048": "Puzzle 2048",
+  "p2048Line": "Jogo de fusão de tiles numéricos",
+  "color": "Teste de Sensibilidade de Cor",
+  "iq": "Teste de IQ Rápido",
+  "lag": "Lagling",
+  "guide": "Ler o guia de Campo Minado"
+ },
+ "help": {
+  "title": "Regras do Campo Minado e primeiras jogadas",
+  "p1": "Cada número mostra quantas das oito casas vizinhas escondem uma mina. Você vence ao abrir todas as casas seguras. O primeiro clique é sempre seguro. Marque uma mina suspeita com o botão direito ou com um toque longo no celular.",
+  "p2": "Quando um número já toca essa quantidade de bandeiras, toque nele para abrir de uma vez as outras vizinhas. Iniciante tem 10 minas, Intermediário 40 e Especialista 99. No celular o tabuleiro fica mais alto para as casas serem fáceis de tocar.",
+  "p3": "Comece pelos cantos e bordas da área aberta, onde há menos vizinhas. Um 1 que toca só uma casa fechada sempre indica uma mina. Se nada for certo, olhe outra parte do tabuleiro antes de chutar."
+ },
+ "ui": {
+  "skip": "Pular para o conteúdo",
+  "theme": "Alternar claro e escuro",
+  "lang": "Mudar idioma",
+  "home": "DopaBrain Início"
+ }
 }
