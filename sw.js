@@ -1,4 +1,4 @@
-const CACHE_NAME = 'minesweeper-v11-brain-theme';
+const CACHE_NAME = 'minesweeper-v12-brain-theme';
 const URLS_TO_CACHE = [
   './',
   './index.html',
