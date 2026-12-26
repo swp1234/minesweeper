@@ -323,7 +323,7 @@
     const url = `https://dopabrain.com/minesweeper/?lang=${i18n.currentLang}`;
     const status = $("share-status");
     const native = async () => { await navigator.share({ text, url }); track("minesweeper_share", { method: "native" }); };
-    const copy = async () => { await navigator.clipboard.writeText(`${text}\n${url}`); status.textContent = t("share.copied"); track("minesweeper_share", { method: "clipboard" }); };
+    const copy = async () => { if (!await SaveShare.copy(`${text}\n${url}`)) throw new DOMException("", "AbortError"); status.textContent = t("share.copied"); track("minesweeper_share", { method: "clipboard" }); };
     const ways = matchMedia("(pointer: coarse)").matches && navigator.share ? [native, copy] : [copy, native];
     for (const way of ways) {
       try { return await way(); } catch (error) { if (error && error.name === "AbortError") return; }

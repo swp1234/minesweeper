@@ -1,11 +1,11 @@
-const CACHE_NAME = 'minesweeper-v13-fair-boards';
+const CACHE_NAME = 'minesweeper-v14-copy';
 const SCOPE = '/minesweeper/';
 const ASSETS = [
   SCOPE,
   SCOPE + 'css/style.css?v=20261225',
   SCOPE + 'js/i18n.js?v=20261225',
   SCOPE + 'js/mines.js?v=20261225',
-  SCOPE + 'js/app.js?v=20261225',
+  SCOPE + 'js/app.js?v=20261227c',
   SCOPE + 'manifest.json',
   SCOPE + 'icon-192.svg'
 ];
